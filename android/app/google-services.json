@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986060008086",
+    "project_id": "hospitalproject-a95de",
+    "storage_bucket": "hospitalproject-a95de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986060008086:android:f3ecf3b2711f0c73c030b7",
+        "android_client_info": {
+          "package_name": "com.example.g_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3T1YC991_YDwPOwdLRVjfx3NlyVQyFVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
